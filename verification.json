@@ -1,0 +1,12 @@
+{
+  "python": "3.12.14",
+  "independent_clean_kernel_runs": 2,
+  "identical_csv": true,
+  "executed_code_cells": 6,
+  "identical_to_previous_version": true,
+  "notebook_tests": 12,
+  "standalone_tests": 21,
+  "rows": 98,
+  "nbformat": "5.11.1",
+  "matplotlib": "3.11.2"
+}

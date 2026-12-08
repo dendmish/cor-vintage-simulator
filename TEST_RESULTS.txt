@@ -1,0 +1,28 @@
+test_all_month_ends_in_leap_centuries (__main__.IndependentCalendarTests.test_all_month_ends_in_leap_centuries) ... ok
+test_calendar_shift_against_enumeration (__main__.IndependentCalendarTests.test_calendar_shift_against_enumeration) ... ok
+test_full_months_against_brute_anniversaries (__main__.IndependentCalendarTests.test_full_months_against_brute_anniversaries) ... ok
+test_random_simulation_observation_keys_against_oracle (__main__.IndependentCalendarTests.test_random_simulation_observation_keys_against_oracle) ... ok
+test_log_against_high_precision_decimal (__main__.IndependentNumericalTests.test_log_against_high_precision_decimal) ... ok
+test_power_against_high_precision_decimal (__main__.IndependentNumericalTests.test_power_against_high_precision_decimal) ... ok
+test_uniform_noise_moments_bins_and_lag (__main__.IndependentNumericalTests.test_uniform_noise_moments_bins_and_lag) ... ok
+test_invalid_parameters_csv (__main__.InputCsvTests.test_invalid_parameters_csv)
+Ошибочные числа, даты, типы кривых и строки CSV отклоняются. ... ok
+test_parameters_csv_roundtrip (__main__.InputCsvTests.test_parameters_csv_roundtrip)
+Сохранённые параметры восстанавливают тот же эксперимент и результат. ... ok
+test_bounds_and_identity (__main__.NotebookTests.test_bounds_and_identity) ... ok
+test_calendar (__main__.NotebookTests.test_calendar) ... ok
+test_csv_log_and_empty (__main__.NotebookTests.test_csv_log_and_empty) ... ok
+test_exact_age_four_and_young (__main__.NotebookTests.test_exact_age_four_and_young) ... ok
+test_invalid_inputs (__main__.NotebookTests.test_invalid_inputs) ... ok
+test_large_noise_and_negative_cor (__main__.NotebookTests.test_large_noise_and_negative_cor) ... ok
+test_manual_formulas (__main__.NotebookTests.test_manual_formulas) ... ok
+test_midmonth_boundary (__main__.NotebookTests.test_midmonth_boundary) ... ok
+test_pdf_dates_and_counts (__main__.NotebookTests.test_pdf_dates_and_counts) ... ok
+test_seed_and_global_state (__main__.NotebookTests.test_seed_and_global_state) ... ok
+test_uniform_statistics (__main__.NotebookTests.test_uniform_statistics) ... ok
+test_zero_noise_and_curve (__main__.NotebookTests.test_zero_noise_and_curve) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.853s
+
+OK
